@@ -10,7 +10,7 @@ import Culture from './components/Culture';
 // import AnimeHistory from './components/AnimeHistory';
 import Seasons from './components/Seasons';
 import Arigato from './Arigato';
-import Hero from './Components/Hero';
+import Hero from './components/Hero';
 
 function App() {
   return (
