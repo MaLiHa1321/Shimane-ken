@@ -1,16 +1,35 @@
-# React + Vite
+🌸 Shimane-ken Travel Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and elegant web application that showcases information about Shimane Prefecture (島根県) in Japan. This project is designed to help users explore cultural highlights, attractions, and essential travel information in a visually appealing way.
 
-Currently, two official plugins are available:
+🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+👉 https://shimane-ken.vercel.app/
 
-## React Compiler
+📌 Features
+🗾 Overview of Shimane Prefecture
+🏯 Highlighted tourist attractions
+🧭 Easy navigation and clean UI
+📱 Responsive design (mobile-friendly)
+⚡ Fast performance with modern frontend tools
+🛠️ Tech Stack
+Frontend: HTML, CSS, JavaScript / React (adjust if needed)
+Styling: Tailwind CSS / Custom CSS
+Deployment: Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🎯 Purpose of the Project
 
-## Expanding the ESLint configuration
+This project was built to:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Practice frontend development skills
+Learn responsive UI design
+Explore Japanese culture and geography
+Build a deployable real-world project
+
+📬 Contact
+
+If you have any suggestions or feedback, feel free to reach out!
+
+⭐ Acknowledgements
+Inspired by Japanese tourism websites
+Cultural information from public travel resources
